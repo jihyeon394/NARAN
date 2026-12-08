@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Store</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FAF9F5;
+    color: #292923;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 6%;
+    border-bottom: 1px solid #dedbd4;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292923;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 90px 6%;
+    background: #F3E9DA;
+}
+
+.hero span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #C66A28;
+}
+
+.hero h1 {
+    font-size: clamp(44px, 6vw, 76px);
+    font-weight: 500;
+    letter-spacing: -3px;
+    line-height: 1.1;
+    margin: 22px 0;
+}
+
+.hero p {
+    max-width: 580px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #68645C;
+}
+
+.shop-button {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 14px 30px;
+    background: #C66A28;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.shop {
+    padding: 55px 6% 80px;
+}
+
+.shop-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.shop-heading h2 {
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.shop-heading span {
+    font-size: 13px;
+    color: #888;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #EDE9E0;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.product-image:hover img {
+    transform: scale(1.05);
+}
+
+.product h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 18px;
+}
+
+.description {
+    font-size: 13px;
+    color: #888;
+    margin: 8px 0 14px;
+}
+
+.price {
+    font-size: 17px;
+    font-weight: 600;
+    color: #C66A28;
+}
+
+footer {
+    padding: 30px 6%;
+    border-top: 1px solid #dedbd4;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #777;
+}
+
+@media (max-width: 650px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NARAN</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#shop">Shop</a>
+    </nav>
+</header>
+
+<section class="hero" id="about">
+    <span>CONSCIOUS BEAUTY, EVERY DAY</span>
+
+    <h1>
+        A cleaner routine.<br>
+        A better tomorrow.
+    </h1>
+
+    <p>
+        We create thoughtful cleansing products that care
+        for your skin and the planet. Discover a more
+        sustainable approach to everyday beauty.
+    </p>
+
+    <a href="#shop" class="shop-button">
+        Explore Products
+    </a>
+</section>
+
+<section class="shop" id="shop">
+
+    <div class="shop-heading">
+        <h2>Our Products</h2>
+        <span>03 Products</span>
+    </div>
+
+    <div class="products">
+
+        <article class="product">
+            <div class="product-image">
+                <img src="assets/pad.jpg" alt="Wool Cleansing Pad">
+            </div>
+            <h3>Wool Cleansing Pad</h3>
+            <p class="description">3 pieces + wash bag</p>
+            <p class="price">₩18,900</p>
+        </article>
+
+        <article class="product">
+            <div class="product-image">
+                <img src="assets/brush.jpg" alt="Wool Cleansing Brush">
+            </div>
+            <h3>Wool Cleansing Brush</h3>
+            <p class="description">Daily cleansing tool</p>
+            <p class="price">₩19,900</p>
+        </article>
+
+        <article class="product">
+            <div class="product-image">
+                <img src="assets/oil.jpg" alt="Sea Buckthorn Cleansing Oil">
+            </div>
+            <h3>Sea Buckthorn Cleansing Oil</h3>
+            <p class="description">200 ml</p>
+            <p class="price">₩21,900</p>
+        </article>
+
+    </div>
+</section>
+
+<footer>
+    <span>NARAN © 2026</span>
+    <span>Beauty with a purpose.</span>
+</footer>
+
+</body>
+</html>
